@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>no na x NESCAFÉ — Always Moving. Never Boring.</title>
+  <meta name="description" content="Always Moving. Never Boring. Jelajahi koleksi kolaborasi resmi no na x NESCAFÉ: Caramel Macchiato, Cappuccino, Latte, dan Ice Black." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Minimalist Navbar: quick navigation on left, official no na x NESCAFÉ lockup on right -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <nav class="header-nav" aria-label="Navigasi Utama">
+        <a href="#collection" class="nav-link">Collection</a>
+        <a href="#members" class="nav-link">no na</a>
+        <a href="#story" class="nav-link">Story</a>
+        <button type="button" class="nav-cart-btn" id="navCartBtn" aria-label="Lihat ringkasan keranjang">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="nav-cart-label">Cart</span>
+          <span class="nav-cart-badge" id="navCartCount">0</span>
+        </button>
+      </nav>
+
+      <!-- Official Collaboration Logo Lockup (no na x NESCAFÉ) without extra background -->
+      <a href="#hero" class="collab-brand" aria-label="no na x NESCAFÉ — Kembali ke atas">
+        <img src="assets/logo-nona.png" alt="Logo resmi no na" class="brand-logo brand-logo--nona" width="500" height="351" />
+        <span class="collab-x" aria-hidden="true">x</span>
+        <img src="assets/logo-nescafe.jpg" alt="Logo resmi NESCAFÉ" class="brand-logo brand-logo--nescafe" width="1024" height="576" />
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01 / HERO SECTION -->
+    <section class="hero-section" id="hero" aria-labelledby="hero-title">
+      <div class="hero-ambient hero-ambient--sky" aria-hidden="true"></div>
+      <div class="hero-ambient hero-ambient--caramel" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <!-- Official lockup directly on hero surface without extra background container -->
+          <div class="hero-lockup" aria-label="Kolaborasi resmi no na x NESCAFÉ">
+            <img src="assets/logo-nona.png" alt="no na" class="hero-lockup-logo hero-lockup-logo--nona" width="500" height="351" />
+            <span class="collab-x collab-x--hero" aria-hidden="true">x</span>
+            <img src="assets/logo-nescafe.jpg" alt="NESCAFÉ" class="hero-lockup-logo hero-lockup-logo--nescafe" width="1024" height="576" />
+          </div>
+
+          <!-- Locked main campaign headline -->
+          <h1 class="hero-title" id="hero-title">Always Moving. Never Boring.</h1>
+
+          <p class="hero-copy">
+            Hari-hari penuh aktivitas, selalu ada hal baru buat dijelajahi. Biar setiap momen makin seru, nikmati varian favoritmu dan keep moving with no na x NESCAFÉ.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#collection" class="btn btn-primary hero-cta" id="heroCta">
+              <span>Explore the Collection</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#members" class="btn btn-ghost">Meet no na</a>
+          </div>
+
+          <div class="hero-highlights" aria-label="Sorotan campaign">
+            <span class="highlight-chip"><span class="chip-dot chip-dot--red" aria-hidden="true"></span> 4 Varian Kolaborasi</span>
+            <span class="highlight-chip"><span class="chip-dot chip-dot--blue" aria-hidden="true"></span> Bold Coffee &times; Youthful Energy</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-media-frame">
+            <img
+              src="assets/campaign-group.jpg"
+              alt="Grup no na bersama kaleng NESCAFÉ dalam campaign Always Moving. Never Boring."
+              class="hero-media-img"
+              width="1024"
+              height="819"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / PRODUCT COLLECTION & SHOPPING SECTION -->
+    <section class="collection-section" id="collection" aria-labelledby="collection-title">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-eyebrow">THE COLLECTION</span>
+          <h2 class="section-title" id="collection-title">Empat Rasa. Satu Energi.</h2>
+          <p class="section-subtitle">
+            Pilih varian kopi favoritmu langsung di sini, atur jumlahnya, lalu lanjut ke checkout dalam hitungan detik.
+          </p>
+        </div>
+
+        <!-- 4 Product Cards displayed together in one non-carousel responsive grid -->
+        <div class="product-grid" id="productGrid" role="list"></div>
+
+        <!-- Integrated Cart Summary & Checkout within the Product Collection section -->
+        <div class="cart-summary-panel" id="cart-summary" aria-labelledby="cart-summary-title">
+          <div class="cart-summary-left">
+            <div class="cart-summary-head">
+              <div>
+                <span class="cart-eyebrow">RINGKASAN PESANAN</span>
+                <h3 class="cart-title" id="cart-summary-title">Keranjang Kamu</h3>
+              </div>
+              <span class="cart-count-pill" id="cartItemPill">0 item</span>
+            </div>
+
+            <div class="cart-items-list" id="cartItemsList" aria-live="polite">
+              <p class="cart-empty-state">
+                Belum ada produk yang dipilih. Pilih varian dari empat kartu di atas untuk mulai.
+              </p>
+            </div>
+          </div>
+
+          <div class="cart-summary-right">
+            <div class="cart-totals-card">
+              <div class="cart-total-row">
+                <span>Total Item</span>
+                <strong id="summaryTotalQty">0</strong>
+              </div>
+              <div class="cart-total-row cart-total-row--subtotal">
+                <span>Subtotal</span>
+                <strong id="summarySubtotal">Rp0</strong>
+              </div>
+              <button type="button" class="btn btn-primary btn-checkout" id="checkoutBtn" disabled>
+                <span>Checkout</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+              <p class="checkout-helper" id="checkoutHelper">
+                Pilih minimal 1 produk untuk melanjutkan ke checkout.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / NO NA MEMBERS CAROUSEL SECTION -->
+    <section class="members-section" id="members" aria-labelledby="members-title">
+      <div class="container">
+        <div class="members-header">
+          <div class="section-header">
+            <span class="section-eyebrow section-eyebrow--blue">NO NA MEMBERS</span>
+            <h2 class="section-title" id="members-title">Meet the Girls Behind the Vibes.</h2>
+            <p class="section-subtitle">
+              A little energy, a lot of personality. Kenalan lebih dekat dengan no na dan lihat keseruan di balik kolaborasi ini.
+            </p>
+          </div>
+
+          <div class="carousel-controls-top" aria-label="Navigasi carousel member">
+            <button type="button" class="carousel-btn" id="carouselPrevBtn" aria-label="Slide sebelumnya">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button type="button" class="carousel-btn" id="carouselNextBtn" aria-label="Slide berikutnya">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-viewport" id="membersCarousel" tabindex="0" aria-roledescription="carousel" aria-label="Galeri foto member no na">
+          <div class="carousel-track" id="carouselTrack">
+            <figure class="member-slide">
+              <div class="member-photo-box">
+                <img src="assets/member-caramel-sky.jpg" alt="Baila Fauri bersama NESCAFÉ Caramel Macchiato" class="member-photo" width="1024" height="819" draggable="false" />
+              </div>
+              <figcaption class="member-caption">
+                <span class="member-tag member-tag--sky">Baila Fauri • Caramel Macchiato</span>
+                <p>Baila bawa energi ceria dan bebas bergerak di bawah langit cerah bareng manisnya Caramel Macchiato.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="member-slide">
+              <div class="member-photo-box">
+                <img src="assets/member-cappuccino-grass.jpg" alt="Christy Gardena bersama NESCAFÉ Cappuccino" class="member-photo" width="1024" height="819" draggable="false" />
+              </div>
+              <figcaption class="member-caption">
+                <span class="member-tag member-tag--red">Christy Gardena • Cappuccino</span>
+                <p>Christy menikmati momen santai penuh gaya sebelum lanjut ke aktivitas seru berikutnya.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="member-slide">
+              <div class="member-photo-box">
+                <img src="assets/member-latte-stadium.jpg" alt="Shazfa Adesya (Shaz) menikmati NESCAFÉ Latte" class="member-photo" width="1024" height="819" draggable="false" />
+              </div>
+              <figcaption class="member-caption">
+                <span class="member-tag member-tag--caramel">Shazfa Adesya (Shaz) • Latte</span>
+                <p>Shaz pilih rasa creamy dan ringan dari Latte buat nemenin waktu break di sela jadwal padat.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="member-slide">
+              <div class="member-photo-box">
+                <img src="assets/member-iceblack-court.jpg" alt="Esther Geraldine memegang NESCAFÉ Ice Black" class="member-photo" width="1024" height="819" draggable="false" />
+              </div>
+              <figcaption class="member-caption">
+                <span class="member-tag member-tag--espresso">Esther Geraldine • Ice Black</span>
+                <p>Esther tampil bold dan siap fokus sepanjang hari ditemani karakter kopi kuat dari Ice Black.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="member-slide">
+              <div class="member-photo-box">
+                <img src="assets/campaign-group.jpg" alt="Baila, Christy, Esther, dan Shaz (no na) bersama NESCAFÉ" class="member-photo" width="1024" height="819" draggable="false" />
+              </div>
+              <figcaption class="member-caption">
+                <span class="member-tag member-tag--blue">Baila, Christy, Esther &amp; Shaz • no na</span>
+                <p>Keempat member no na berkumpul dalam satu energi penuh warna yang bikin hari nggak pernah membosankan.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="carousel-footer">
+          <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Pilih slide member"></div>
+          <span class="carousel-hint">Geser atau klik panah untuk melihat semua foto</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / COLLABORATION STORY SECTION -->
+    <section class="story-section" id="story" aria-labelledby="story-title">
+      <div class="container story-grid">
+        <div class="story-visual">
+          <figure class="story-frame">
+            <img
+              src="assets/story-group-stadium.jpg"
+              alt="Baila, Christy, Esther, dan Shaz dalam kolaborasi no na x NESCAFÉ"
+              class="story-img"
+              width="818"
+              height="1024"
+            />
+          </figure>
+        </div>
+
+        <div class="story-content">
+          <span class="section-eyebrow">COLLABORATION STORY</span>
+          <h2 class="section-title" id="story-title">Two Names, One Big Energy.</h2>
+          <p class="story-lead">
+            When NESCAFÉ meets no na, something exciting happens.
+          </p>
+          <p class="story-body">
+            Perpaduan kopi favorit dan energi no na hadir untuk menemani hari-harimu yang nggak pernah monoton. Because every day deserves its own little excitement.
+          </p>
+
+          <div class="story-pillars">
+            <div class="pillar-item">
+              <span class="pillar-accent pillar-accent--red" aria-hidden="true"></span>
+              <div>
+                <strong>Bold Coffee Character</strong>
+                <span>Rasa ikonik NESCAFÉ yang siap nemenin ritme harianmu.</span>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-accent pillar-accent--blue" aria-hidden="true"></span>
+              <div>
+                <strong>Youthful no na Spirit</strong>
+                <span>Playful, ekspresif, dan selalu punya cara baru buat bergerak.</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#collection" class="btn btn-secondary">
+            <span>Pilih Varian Favoritmu</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-block">
+        <!-- Official no na x NESCAFÉ lockup without extra background container -->
+        <div class="footer-lockup" aria-label="no na x NESCAFÉ">
+          <img src="assets/logo-nona.png" alt="no na" class="footer-logo footer-logo--nona" width="500" height="351" />
+          <span class="collab-x collab-x--footer" aria-hidden="true">x</span>
+          <img src="assets/logo-nescafe.jpg" alt="NESCAFÉ" class="footer-logo footer-logo--nescafe" width="1024" height="576" />
+        </div>
+        <p class="footer-tagline">Always Moving. Never Boring.</p>
+      </div>
+
+      <div class="footer-meta">
+        <nav class="footer-links" aria-label="Tautan footer">
+          <a href="#hero">Home</a>
+          <a href="#collection">Collection</a>
+          <a href="#members">no na</a>
+          <a href="#story">Story</a>
+        </nav>
+        <p class="footer-note">no na x NESCAFÉ Campaign Landing Page • Tracking &amp; Checkout URL menggunakan placeholder sebelum launch.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 3-Step Checkout Modal: Step 1 Nama -> Step 2 WhatsApp -> Step 3 Shipping Address -->
+  <div class="modal-backdrop" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="section-eyebrow" id="checkoutStepEyebrow">CHECKOUT • LANGKAH 1 DARI 3</span>
+          <h3 class="modal-title" id="modalTitle">Lengkapi Data Pengiriman</h3>
+        </div>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Tutup checkout">&times;</button>
+      </div>
+
+      <!-- Compact Cart Overview -->
+      <div class="checkout-order-pill" id="checkoutOrderPill">
+        <span id="modalOrderCount">0 item</span>
+        <strong id="modalSubtotal">Rp0</strong>
+      </div>
+
+      <!-- 3-Step Visual Stepper -->
+      <ol class="checkout-stepper" id="checkoutStepper" aria-label="Tahapan checkout">
+        <li class="stepper-item is-active" data-step="1">
+          <span class="stepper-num">1</span>
+          <span class="stepper-label">Nama</span>
+        </li>
+        <li class="stepper-item" data-step="2">
+          <span class="stepper-num">2</span>
+          <span class="stepper-label">WhatsApp</span>
+        </li>
+        <li class="stepper-item" data-step="3">
+          <span class="stepper-num">3</span>
+          <span class="stepper-label">Shipping Address</span>
+        </li>
+      </ol>
+
+      <form id="checkoutForm" novalidate>
+        <!-- STEP 1: NAMA -->
+        <div class="checkout-step-panel" data-step-panel="1">
+          <label for="customerName" class="field-label">Nama Lengkap</label>
+          <input
+            type="text"
+            id="customerName"
+            name="customerName"
+            class="field-input"
+            placeholder="Contoh: Nadya Putri"
+            autocomplete="name"
+            required
+          />
+          <p class="field-error" id="errorStep1" hidden>Silakan isi nama lengkap kamu terlebih dahulu.</p>
+          <div class="modal-footer modal-footer--single">
+            <button type="button" class="btn btn-primary" id="toStep2Btn">Lanjut ke WhatsApp &rarr;</button>
+          </div>
+        </div>
+
+        <!-- STEP 2: WHATSAPP -->
+        <div class="checkout-step-panel" data-step-panel="2" hidden>
+          <label for="customerWhatsapp" class="field-label">Nomor WhatsApp</label>
+          <input
+            type="tel"
+            id="customerWhatsapp"
+            name="customerWhatsapp"
+            class="field-input"
+            placeholder="Contoh: 081234567890"
+            autocomplete="tel"
+            required
+          />
+          <p class="field-hint">Digunakan untuk konfirmasi status pesanan kamu.</p>
+          <p class="field-error" id="errorStep2" hidden>Masukkan nomor WhatsApp yang valid (minimal 8 digit).</p>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-ghost" id="backToStep1Btn">&larr; Kembali</button>
+            <button type="button" class="btn btn-primary" id="toStep3Btn">Lanjut ke Alamat &rarr;</button>
+          </div>
+        </div>
+
+        <!-- STEP 3: SHIPPING ADDRESS -->
+        <div class="checkout-step-panel" data-step-panel="3" hidden>
+          <label for="customerAddress" class="field-label">Shipping Address</label>
+          <textarea
+            id="customerAddress"
+            name="customerAddress"
+            class="field-textarea"
+            rows="3"
+            placeholder="Masukkan alamat lengkap pengiriman (nama jalan, nomor rumah, kecamatan, kota, kode pos)"
+            autocomplete="street-address"
+            required
+          ></textarea>
+          <p class="field-error" id="errorStep3" hidden>Silakan lengkapi alamat pengiriman kamu.</p>
+
+          <div class="checkout-mini-review" id="checkoutCustomerPreview"></div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-ghost" id="backToStep2Btn">&larr; Kembali</button>
+            <button type="submit" class="btn btn-primary" id="confirmOrderBtn">Konfirmasi Pesanan</button>
+          </div>
+        </div>
+
+        <!-- STEP 4 (CONFIRMATION VIEW AFTER SUBMITTING 3 STEPS) -->
+        <div class="checkout-step-panel" data-step-panel="done" hidden>
+          <div class="checkout-success-banner">
+            <strong>Pesanan Siap Diproses!</strong>
+            <p>Terima kasih, data pengiriman dan ringkasan belanja kamu sudah tercatat.</p>
+          </div>
+
+          <div class="checkout-final-summary" id="checkoutFinalSummary"></div>
+
+          <div class="modal-placeholder-box">
+            <strong>Status Integrasi Checkout</strong>
+            <p>
+              Event <code>InitiateCheckout</code> telah tercatat. Tautan checkout eksternal belum dikonfigurasi (<code>PLACEHOLDER_CHECKOUT_URL</code>) dan dapat dihubungkan sebelum launch.
+            </p>
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-ghost" id="resetCartBtn">Kosongkan Keranjang</button>
+            <button type="button" class="btn btn-primary" id="continueShoppingBtn">Selesai</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="tracking.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
